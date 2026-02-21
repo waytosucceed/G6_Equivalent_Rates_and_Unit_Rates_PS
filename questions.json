@@ -1,0 +1,284 @@
+{
+  "heading": "G6_Equivalent Rates & Unit Rates",
+  "topics": [
+    {
+        "heading": "Equivalent Rates & Unit Rates",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "5 kg of apples cost $15. How much do 15 kg of apples cost?"
+    ],
+    "options": [
+      { "text": "$30" },
+      { "text": "$35" },
+      { "text": "$45" },
+      { "text": "$50" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "6 notebooks cost $9. How much do 12 notebooks cost?"
+    ],
+    "options": [
+      { "text": "$15" },
+      { "text": "$18" },
+      { "text": "$21" },
+      { "text": "$24" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "4 litres of juice cost $6.40. How much do 8 litres cost?"
+    ],
+    "options": [
+      { "text": "$10.40" },
+      { "text": "$11.80" },
+      { "text": "$12.80" },
+      { "text": "$14.40" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "12 chocolates cost $9.60. How much do 6 chocolates cost?"
+    ],
+    "options": [
+      { "text": "$4.40" },
+      { "text": "$4.60" },
+      { "text": "$4.80" },
+      { "text": "$5.20" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "20 kg of potatoes cost $30. How much will 10 kg of potatoes cost?"
+    ],
+    "options": [
+      { "text": "$15" },
+      { "text": "$13" },
+      { "text": "$12" },
+      { "text": "$10" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "8 pens cost $6.40. How much do 4 pens cost?"
+    ],
+    "options": [
+      { "text": "$2.80" },
+      { "text": "$3.20" },
+      { "text": "$3.60" },
+      { "text": "$4.00" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "3 packets of biscuits cost $7.50. How much do 6 packets cost?"
+    ],
+    "options": [
+      { "text": "$12.50" },
+      { "text": "$13.50" },
+      { "text": "$15.00" },
+      { "text": "$16.50" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "9 metres of cloth cost $18. How much does 3 metres cost?"
+    ],
+    "options": [
+      { "text": "$4" },
+      { "text": "$5" },
+      { "text": "$6" },
+      { "text": "$8" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "14 eggs cost $7.00. How much do 7 eggs cost?"
+    ],
+    "options": [
+      { "text": "$3.00" },
+      { "text": "$3.50" },
+      { "text": "$4.00" },
+      { "text": "$4.50" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "6 kg of sugar cost $9.00. How much will 18 kg of sugar cost?"
+    ],
+    "options": [
+      { "text": "$18.00" },
+      { "text": "$21.00" },
+      { "text": "$24.00" },
+      { "text": "$27.00" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "6 kg of bananas cost $9.00. What is the cost of 1 kg of bananas?"
+    ],
+    "options": [
+      { "text": "$1.00" },
+      { "text": "$1.25" },
+      { "text": "$1.50" },
+      { "text": "$2.00" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "4 litres of milk cost $6.00. How much does ",{
+              "fraction": {
+                "whole": 1,
+                "numerator": 1,
+                "denominator": 2
+              }
+            }," litres of milk cost?"
+    ],
+    "options": [
+      { "text": "$2.00" },
+      { "text": "$2.25" },
+      { "text": "$2.50" },
+      { "text": "$3.00" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "5 kg of rice cost $12.50. How much does 2 kg of rice cost?"
+    ],
+    "options": [
+      { "text": "$4.50" },
+      { "text": "$5.00" },
+      { "text": "$6.00" },
+      { "text": "$7.50" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "10 metres of rope cost $25.00. How much does",{
+              "fraction": {
+                "whole": "",
+                "numerator": 1,
+                "denominator": 2
+              }
+            }," metre of rope cost?"
+    ],
+    "options": [
+      { "text": "$1.25" },
+      { "text": "$1.52" },
+      { "text": "$1.50" },
+      { "text": "$2.50" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "The cost of 4 kilograms of apples is $20.<br>What is the cost of 500 grams of apples?<br>Hint: 1 kilogram = 1000 grams"
+    ],
+    "options": [
+      { "text": "$2.50" },
+      { "text": "$3.50" },
+      { "text": "$4" },
+      { "text": "$5" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "12 kg of flour cost $18.00. How much does 1.5 kg of flour cost?"
+    ],
+    "options": [
+      { "text": "$1.00" },
+      { "text": "$1.25" },
+      { "text": "$2.50" },
+      { "text": "$2.25" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "8 notebooks cost $12.00. How much does 1 notebook cost?"
+    ],
+    "options": [
+      { "text": "$1.25" },
+      { "text": "$1.50" },
+      { "text": "$1.75" },
+      { "text": "$2.00" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "A bus uses $15 worth of fuel to travel 5 kilometers.<br>How much fuel cost is needed to travel 2000 meters?<br>Hint: 1 kilometer = 1000 meters"
+    ],
+    "options": [
+      { "text": "$4" },
+      { "text": "$5" },
+      { "text": "$6" },
+      { "text": "$7" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "9 kg of tomatoes cost $10.80. How much does 2 kg of tomatoes cost?"
+    ],
+    "options": [
+      { "text": "$2.20" },
+      { "text": "$2.40" },
+      { "text": "$2.60" },
+      { "text": "$2.80" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "A roll of cloth costs $18 for 300 centimeters.<br>What is the cost of 120 centimeters of the cloth? <br>Hint: 1 meter = 100 centimeters"
+    ],
+    "options": [
+      { "text": "$6" },
+      { "text": "$7.20" },
+      { "text": "$8" },
+      { "text": "$9" }
+    ],
+    "answer": 1
+  }
+]
+
+
+      }
+  ]
+}
